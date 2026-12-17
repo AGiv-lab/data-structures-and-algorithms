@@ -27,3 +27,4 @@ To run your tests
 - [Code Challenge 6: Linked List Insertions](./javascript/401/cc6-linked-list-insertions.md)
 - [Code Challenge 18: FizzBuzz Tree](./javascript/401/cc18-tree-fizz-buzz.md)
 - [Code Challenge 35: Graphs](./javascript/graph/README.md)
+- [Code Challenge 37: Graph Business Trip](./javascript/graph-business-trip/README.md)
